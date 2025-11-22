@@ -2,841 +2,845 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="description"
-        content="AI Neuroimaging Lab – Advancing neurotechnology through research in EEG, brain imaging, mental health, and artificial intelligence">
-    <meta property="og:title" content="AI Neuroimaging Lab" />
-    <meta property="og:description"
-        content="An academic research lab focused on EEG, multimodal neuroimaging, cognitive neuroscience, and AI for brain health" />
-    <meta property="og:url" content="https://qishengjudy.github.io/fengliulab-ai/" />
-    <meta property="og:image" content="static/images/aineuroimaginglab.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:title" content="AI Neuroimaging Lab">
-    <meta name="twitter:description"
-        content="Exploring brain dynamics and mental health using multimodal neuroimaging and deep learning.">
-    <meta name="twitter:image" content="static/images/aineuroimaginglab.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="keywords"
-        content="EEG, Brain Imaging, Neuroimaging, Mental Health, Deep Learning, Multimodal Fusion, Cognitive Neuroscience, iEEG, MEG, AI in Neuroscience, Neurotechnology, NeuroAI">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title>AI Neuroimaging Research Team</title>
-    <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --primary-color: #4A90E2;  
-            --secondary-color: #2C3E50;  
-            --accent-color: #6BA8E5;  
-            --text-primary: #1e1e1e;
-            --text-secondary: #5a5a5a;
-            --bg-primary: #ffffff;
-            --bg-secondary: #d9e1ec;  
-            --border-color: #cfd8e3;
-            --success-color: #5AB9EA;  
-            --gradient-1: linear-gradient(135deg, #4A90E2 0%, #6BA8E5 100%);
-            --gradient-2: linear-gradient(135deg, #3B5998 0%, #4A90E2 100%);
-            --gradient-3: linear-gradient(135deg, #4A90E2 0%, #B3D4FC 100%);
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            line-height: 1.6;
-            color: var(--text-primary);
-            background: var(--bg-primary);
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        /* Navigation */
-        .navbar {
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--border-color);
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            z-index: 1000;
-            padding: 1rem 0;
-        }
-
-        .nav-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-logo {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            font-size: 1.25rem;
-            font-weight: 600;
-            color: var(--primary-color);
-            text-decoration: none;
-        }
-
-        .nav-menu {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-        }
-
-        .nav-link {
-            color: var(--text-primary);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s ease;
-        }
-
-        .nav-link:hover {
-            color: var(--primary-color);
-        }
-
-        /* Hero Section */
-        .hero {
-            background: var(--gradient-1);
-            color: white;
-            padding: 140px 0 80px;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
-            animation: float 20s ease-in-out infinite;
-        }
-
-        @keyframes float {
-
-            0%,
-            100% {
-                transform: translateY(0px);
-            }
-
-            50% {
-                transform: translateY(-20px);
-            }
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 1;
-        }
-
-        .hero-logo {
-            margin-bottom: 2rem;
-        }
-
-        .title {
-            font-size: 3.5rem;
-            font-weight: 700;
-            margin-bottom: 1.5rem;
-            line-height: 1.2;
-        }
-
-        .subtitle {
-            font-size: 1.25rem;
-            margin-bottom: 2rem;
-            opacity: 0.9;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .cta-button {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 12px 24px;
-            background: rgba(255, 255, 255, 0.2);
-            color: white;
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            backdrop-filter: blur(10px);
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 500;
-            transition: all 0.3s ease;
-        }
-
-        .cta-button:hover {
-            background: rgba(255, 255, 255, 0.3);
-            transform: translateY(-2px);
-        }
-
-        /* Section Styling */
-        .section {
-            padding: 80px 0;
-        }
-
-        .section-light {
-            background: var(--bg-secondary);
-        }
-
-        .section-title {
-            font-size: 2.5rem;
-            font-weight: 600;
-            text-align: center;
-            margin-bottom: 3rem;
-            color: var(--text-primary);
-        }
-
-        .section-subtitle {
-            font-size: 1.2rem;
-            text-align: center;
-            color: var(--text-secondary);
-            margin-bottom: 4rem;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        /* Hospital Info */
-        .hospital-info {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 3rem;
-            margin-bottom: 4rem;
-        }
-
-        .info-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-            border: 1px solid var(--border-color);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .info-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1);
-        }
-
-        .info-icon {
-            width: 60px;
-            height: 60px;
-            background: var(--gradient-1);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 1.5rem;
-            font-size: 1.5rem;
-        }
-
-        .info-title {
-            font-size: 1.25rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            color: var(--text-primary);
-        }
-
-        .info-description {
-            color: var(--text-secondary);
-            line-height: 1.6;
-        }
-
-        /* Team Section */
-        .team-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2.5rem;
-            margin-bottom: 4rem;
-            justify-items: center;
-        }
-
-        .team-member {
-            background: white;
-            padding: 2rem;
-            border-radius: 20px;
-            box-shadow: 0 8px 25px -5px rgba(0, 0, 0, 0.1);
-            border: 1px solid var(--border-color);
-            transition: all 0.3s ease;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-            width: 100%;
-            max-width: 320px;
-        }
-
-        .team-member::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background: var(--gradient-1);
-        }
-
-        .team-member:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.15);
-        }
-
-        .team-avatar {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            margin: 0 auto 1.5rem;
-            overflow: hidden;
-            border: 4px solid var(--border-color);
-            transition: all 0.3s ease;
-            position: relative;
-        }
-
-        .team-member:hover .team-avatar {
-            border-color: var(--primary-color);
-            transform: scale(1.05);
-        }
-
-        .team-avatar img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .team-avatar-placeholder {
-            width: 100%;
-            height: 100%;
-            background: var(--gradient-2);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3rem;
-            color: white;
-        }
-
-        .team-name {
-            font-size: 1.25rem;
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-            color: var(--text-primary);
-        }
-
-        .team-position {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            margin-bottom: 1.5rem;
-            line-height: 1.4;
-        }
-
-        .team-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 10px 20px;
-            background: var(--primary-color);
-            color: white;
-            text-decoration: none;
-            border-radius: 25px;
-            font-weight: 500;
-            font-size: 0.9rem;
-            transition: all 0.3s ease;
-        }
-
-        .team-link:hover {
-            background: #008c5a;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0, 168, 107, 0.3);
-        }
-
-        /* Publications Section */
-        .publications-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 2rem;
-        }
-
-        .publication-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-            border: 1px solid var(--border-color);
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .publication-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 4px;
-            height: 100%;
-            background: var(--primary-color);
-        }
-
-        .publication-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 15px 35px -3px rgba(0, 0, 0, 0.15);
-        }
-
-        .publication-badge {
-            display: inline-block;
-            background: var(--primary-color);
-            color: white;
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            font-weight: 500;
-            margin-bottom: 1rem;
-        }
-
-        .publication-title {
-            font-size: 1.25rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            color: var(--text-primary);
-            line-height: 1.3;
-        }
-
-        .publication-authors {
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            margin-bottom: 1rem;
-        }
-
-        .publication-description {
-            color: var(--text-secondary);
-            line-height: 1.6;
-            margin-bottom: 1.5rem;
-        }
-
-        .publication-links {
-            display: flex;
-            gap: 0.5rem;
-            flex-wrap: wrap;
-        }
-
-        .publication-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.25rem;
-            padding: 6px 12px;
-            background: var(--bg-secondary);
-            color: var(--text-primary);
-            text-decoration: none;
-            border-radius: 6px;
-            font-size: 0.85rem;
-            font-weight: 500;
-            transition: all 0.3s ease;
-        }
-
-        .publication-link:hover {
-            background: var(--primary-color);
-            color: white;
-        }
-
-        /* Footer */
-        .footer {
-            background: var(--secondary-color);
-            color: white;
-            padding: 3rem 0;
-            text-align: center;
-        }
-
-        .footer-content {
-            opacity: 0.8;
-            line-height: 1.6;
-        }
-
-        .footer-link {
-            color: var(--primary-color);
-            text-decoration: none;
-        }
-
-        .footer-link:hover {
-            text-decoration: underline;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            .nav-menu {
-                display: none;
-            }
-
-            .title {
-                font-size: 2.5rem;
-            }
-
-            .section {
-                padding: 60px 0;
-            }
-
-            .hospital-info,
-            .team-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .team-grid {
-                gap: 2rem;
-            }
-
-            .team-member {
-                max-width: 100%;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .team-avatar {
-                width: 100px;
-                height: 100px;
-            }
-
-            .team-avatar-placeholder {
-                font-size: 2.5rem;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="description"
+    content="Qi (Judy) Sheng – Research Assistant in multimodal neuroimaging, EEG, and AI for brain health">
+  <meta property="og:title" content="Qi (Judy) Sheng | AI Neuroimaging" />
+  <meta property="og:description"
+    content="EEG, multimodal neuroimaging, mental health AI, and large language models for clinical neuroscience." />
+  <meta property="og:url" content="https://qishengjudy.github.io" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:title" content="Qi (Judy) Sheng">
+  <meta name="twitter:description"
+    content="Exploring brain dynamics and mental health using multimodal neuroimaging and deep learning.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="keywords"
+    content="EEG, Brain Imaging, Neuroimaging, Mental Health, Deep Learning, Multimodal Fusion, Cognitive Neuroscience, iEEG, MEG, NeuroAI, LLM in Neuroscience">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Qi (Judy) Sheng | AI Neuroimaging</title>
+  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-color: #4A90E2;
+      --secondary-color: #2C3E50;
+      --accent-color: #6BA8E5;
+      --text-primary: #1e1e1e;
+      --text-secondary: #5a5a5a;
+      --bg-primary: #ffffff;
+      --bg-secondary: #d9e1ec;
+      --border-color: #cfd8e3;
+      --success-color: #5AB9EA;
+      --gradient-1: linear-gradient(135deg, #4A90E2 0%, #6BA8E5 100%);
+      --gradient-2: linear-gradient(135deg, #3B5998 0%, #4A90E2 100%);
+      --gradient-3: linear-gradient(135deg, #4A90E2 0%, #B3D4FC 100%);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; line-height: 1.6; color: var(--text-primary); background: var(--bg-primary); }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    /* Navigation */
+    .navbar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 1rem 0;
+    }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; }
+    .nav-logo {
+      display: flex; align-items: center;
+      font-size: 1.25rem; font-weight: 700; color: var(--primary-color);
+      text-decoration: none;
+      letter-spacing: 0.2px;
+    }
+    .nav-menu { display: flex; gap: 1.5rem; list-style: none; flex-wrap: wrap; }
+    .nav-link { color: var(--text-primary); text-decoration: none; font-weight: 500; transition: color 0.3s ease; }
+    .nav-link:hover { color: var(--primary-color); }
+
+    /* Hero */
+    .hero {
+      background: var(--gradient-1);
+      color: white;
+      padding: 140px 0 80px;
+      text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+      animation: float 20s ease-in-out infinite;
+    }
+    @keyframes float { 0%, 100% { transform: translateY(0px);} 50% { transform: translateY(-20px);} }
+    .hero-content { position: relative; z-index: 1; }
+    .title { font-size: 3.3rem; font-weight: 700; margin-bottom: 1rem; line-height: 1.2; }
+    .subtitle { font-size: 1.2rem; margin-bottom: 1.5rem; opacity: 0.95; max-width: 900px; margin: 0 auto 1.5rem; }
+    .hero-meta { opacity: 0.9; font-size: 1rem; margin-bottom: 2rem; }
+    .hero-meta a { color: white; text-decoration: underline; }
+    .cta-button {
+      display: inline-flex; align-items: center; gap: 0.5rem; padding: 12px 24px;
+      background: rgba(255, 255, 255, 0.2); color: white;
+      border: 1px solid rgba(255, 255, 255, 0.35); backdrop-filter: blur(10px);
+      border-radius: 12px; text-decoration: none; font-weight: 600; font-size: 1.05rem;
+      transition: all 0.3s ease;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.18);
+    }
+    .cta-button:hover { background: rgba(255, 255, 255, 0.3); transform: translateY(-2px); }
+
+    /* Sections */
+    .section { padding: 80px 0; }
+    .section-light { background: var(--bg-secondary); }
+    .section-title { font-size: 2.5rem; font-weight: 600; text-align: center; margin-bottom: 1.5rem; }
+    .section-subtitle { font-size: 1.1rem; text-align: center; color: var(--text-secondary); margin-bottom: 3rem; max-width: 880px; margin-left: auto; margin-right: auto; }
+
+    /* Cards */
+    .hospital-info {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2.2rem; margin-bottom: 1rem;
+    }
+    .info-card {
+      background: white; padding: 2rem; border-radius: 12px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      border: 1px solid var(--border-color);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .info-card:hover { transform: translateY(-4px); box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1); }
+    .info-icon {
+      width: 60px; height: 60px; background: var(--gradient-1); border-radius: 12px;
+      display: flex; align-items: center; justify-content: center; margin-bottom: 1.2rem; font-size: 1.5rem;
+    }
+    .info-title { font-size: 1.2rem; font-weight: 600; margin-bottom: 0.8rem; }
+    .info-description { color: var(--text-secondary); }
+
+    /* Timeline/Experience */
+    .exp-list { display: grid; gap: 1.5rem; }
+    .exp-item {
+      background: white; padding: 1.6rem 1.8rem; border-radius: 12px;
+      border: 1px solid var(--border-color); box-shadow: 0 3px 5px rgba(0,0,0,0.06);
+      position: relative; overflow: hidden;
+    }
+    .exp-item::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--primary-color);
+    }
+    .exp-header { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.4rem; }
+    .exp-role { font-weight: 600; font-size: 1.1rem; }
+    .exp-org { color: var(--text-secondary); font-weight: 500; }
+    .exp-time { color: var(--text-secondary); font-size: 0.95rem; }
+    .exp-bullets { margin-top: 0.6rem; padding-left: 1.1rem; color: var(--text-secondary); }
+    .exp-bullets li { margin: 0.35rem 0; }
+
+    /* Education extra links (Transcript / Graduation Photo / Certificate) */
+    .edu-extras {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .edu-extra-card {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      text-decoration: none;
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.25s ease;
+    }
+    .edu-extra-card:hover {
+      background: var(--primary-color);
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(74,144,226,0.25);
+    }
+    .edu-extra-icon { font-size: 1.2rem; }
+    .cert-row { margin-top: 12px; }
+
+    /* Publications */
+    .publications-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 1.8rem;
+    }
+    .publication-card {
+      background: white; padding: 2rem; border-radius: 12px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      border: 1px solid var(--border-color); transition: all 0.3s ease; position: relative; overflow: hidden;
+    }
+    .publication-card::before { content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: var(--primary-color); }
+    .publication-card:hover { transform: translateY(-4px); box-shadow: 0 15px 35px -3px rgba(0, 0, 0, 0.15); }
+    .publication-badge {
+      display: inline-block; background: var(--primary-color); color: white;
+      padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 500; margin-bottom: 1rem;
+    }
+    .publication-title { font-size: 1.2rem; font-weight: 600; margin-bottom: 0.8rem; line-height: 1.35; }
+    .publication-authors { color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.8rem; }
+    .publication-description { color: var(--text-secondary); margin-bottom: 1rem; }
+    .publication-links { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .publication-link {
+      display: inline-flex; align-items: center; gap: 0.25rem; padding: 6px 12px;
+      background: var(--bg-secondary); color: var(--text-primary);
+      text-decoration: none; border-radius: 6px; font-size: 0.85rem; font-weight: 500; transition: all 0.3s ease;
+    }
+    .publication-link:hover { background: var(--primary-color); color: white; }
+
+    /* Skills extra links (GRE/TOEFL) */
+    .skills-extras {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin: 6px 0 22px;
+    }
+
+    /* Footer */
+    .footer { background: var(--secondary-color); color: white; padding: 3rem 0; text-align: center; }
+    .footer-content { opacity: 0.9; line-height: 1.7; }
+    .footer-link { color: #b3d4fc; text-decoration: none; }
+    .footer-link:hover { text-decoration: underline; }
+
+    @media (max-width: 768px) {
+      .nav-menu { display: none; }
+      .title { font-size: 2.4rem; }
+      .section { padding: 60px 0; }
+      .hospital-info { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-container">
-                <a href="#" class="nav-logo">
-                    <img src="static/images/aineuroimaginglab.png" alt="AI Neuroimaging Lab Logo" style="height: 40px;">
-                    AI Neuroimaging Lab
-                </a>
-                <ul class="nav-menu">
-                    <li><a href="#team" class="nav-link">Team</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#publications" class="nav-link">Publications</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-            </div>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-container">
+        <!-- removed top-left logo image, keep text only -->
+        <a href="#" class="nav-logo">
+          Qi (Judy) Sheng
+        </a>
+        <ul class="nav-menu">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#awards" class="nav-link">Awards</a></li>
+          <li><a href="#publications" class="nav-link">Publications</a></li>
+          <li><a href="#labwork" class="nav-link">Lab Work</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-logo">
+          <img src="static/images/qi-sheng.jpg" alt="Qi Sheng"
+            style="height: 200px; border-radius: 16px; border: 4px solid rgba(255,255,255,0.35);">
         </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-logo">
-                    <img src="static/images/aineuroimaginglab.png" alt="AI Neuroimaging Lab" style="height: 200px;">
-                </div>
+        <h1 class="title">Qi (Judy) Sheng</h1>
+        <p class="subtitle">
+          Research Assistant @ Brain Imaging & Graph Learning Lab (Stevens) <br />
+          Multimodal Neuroimaging · EEG/iEEG/MEG · Graph Learning · LLM Evaluation & Fine-tuning
+        </p>
+        <p class="hero-meta">
+          📧 qs2200@nyu.edu &nbsp;|&nbsp; ☎️ +1 (201) 240-1019 &nbsp;|&nbsp;
+          <a href="https://www.linkedin.com/in/qs19981101">LinkedIn</a> &nbsp;|&nbsp;
+          <a href="static/docs/CV_Qi Sheng.pdf" target="_blank">CV (PDF)</a>
+        </p>
 
-                <h1 class="title">AI Research Team</h1>
-                <p class="subtitle">
-                    Advancing Research in EEG, Mental Health, and Brain Imaging
-                </p>
+        <a href="#publications" class="cta-button">🔬 Explore My Research</a>
+      </div>
+    </div>
+  </section>
 
-                <a href="#publications" class="cta-button">
-                    🔬 Explore Our Research
-                </a>
-            </div>
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About</h2>
+      <p class="section-subtitle">
+        I work at the intersection of multimodal neuroimaging and AI. My research focuses on
+        structure–function brain network modeling for TBI/PTE prediction, brain neural network and
+        graph learning approaches for multimodal fusion, and large language model (LLM) evaluation
+        and fine-tuning for clinical neuroscience applications such as seizure semiology interpretation.
+      </p>
+
+      <div class="hospital-info">
+        <div class="info-card">
+          <div class="info-icon">🧠</div>
+          <h3 class="info-title">Multimodal Neuroimaging</h3>
+          <p class="info-description">
+            Build fMRI–DTI/DWI coupled networks using FSL/MRtrix/SPM/Python, with advanced preprocessing
+            (topup/eddy, dtifit, nonlinear registration) and atlas-based graph construction for clinical cohorts.
+          </p>
         </div>
-    </section>
 
-    <!-- Team Section -->
-    <section class="section section-light" id="team">
-        <div class="container">
-            <h2 class="section-title">Our Research Team</h2>
-            <p class="section-subtitle">
-                Meet the dedicated researchers driving innovation in medical AI
-            </p>
-            
-            <div class="team-grid">
-<!-- Team Member 1 -->
-<div class="team-member">
-    <div class="team-avatar">
-        <img src="static/images/feng-liu.jpg" alt="Dr. Feng Liu" class="team-avatar-img">
-    </div>
-    <h3 class="team-name">Dr. Feng Liu</h3>
-    <p class="team-position">Professor</p>
-    <a href="https://www.stevens.edu/profile/fliu22" class="team-link">
-        🔗 View Profile
-    </a>
-</div>
-
-<!-- Team Member 2 -->
-<div class="team-member">
-    <div class="team-avatar">
-        <img src="static/images/jun-en-ding.jpg" alt="Jun-En Ding" class="team-avatar-img">
-    </div>
-    <h3 class="team-name">Jun-En Ding</h3>
-    <p class="team-position">PhD Student</p>
-    <a href="https://www.jun-ending.com/" class="team-link">
-        🔗 View Profile
-    </a>
-</div>
-
-<!-- Team Member 3 -->
-<div class="team-member">
-    <div class="team-avatar">
-        <img src="static/images/jin-chun-zhi.jpg" alt="Shihao Yang" class="team-avatar-img">
-    </div>
-    <h3 class="team-name">Shihao Yang</h3>
-    <p class="team-position">PhD Student</p>
-</div>
-
-<!-- Team Member 4 -->
-<div class="team-member">
-    <div class="team-avatar">
-        <img src="static/images/hao-zhu.png" alt="Hao Zhu" class="team-avatar-img">
-    </div>
-    <h3 class="team-name">Hao Zhu</h3>
-    <p class="team-position">PhD Student</p>
-    <a href="https:/www.linkedin.com/in/hao-zhu-bci" class="team-link">
-        🔗 View Profile
-    </a>
-</div>
-
-<!-- Team Member 5 -->
-<div class="team-member">
-    <div class="team-avatar">
-        <img src="static/images/wang.jpg" alt="Ethan Wang" class="team-avatar-img">
-    </div>
-    <h3 class="team-name">Ethan Wang</h3>
-    <p class="team-position">PhD Student</p>
-</div>
-
-
-<!-- Team Member 6 -->
-<div class="team-member">
-    <div class="team-avatar">
-        <img src="static/images/xiaoyu-sun.jpg" alt="Xiaoyu Sun" class="team-avatar-img">
-    </div>
-    <h3 class="team-name">Xiaoyu Sun</h3>
-    <p class="team-position">Research Assistant</p>
-    <a href="https://www.linkedin.com/in/xiaoyu-sun-a3b161297" class="team-link">
-        🔗 View Profile
-    </a>
-</div>
-
-<!-- Team Member 7 -->
-<div class="team-member">
-    <div class="team-avatar">
-        <img src="static/images/zirui-wen.jpg" alt="Zirui Wen" class="team-avatar-img">
-    </div>
-    <h3 class="team-name">Zirui Wen</h3>
-    <p class="team-position">Research Assistant</p>
-    <a href="https://www.linkedin.com/in/zirui-wen-76320b327" class="team-link">
-        🔗 View Profile
-    </a>
-</div>
-
-<!-- Team Member 8 -->
-<div class="team-member">
-    <div class="team-avatar">
-        <img src="static/images/qi-sheng.jpg" alt="Qi Sheng" class="team-avatar-img">
-    </div>
-    <h3 class="team-name">Qi Sheng</h3>
-    <p class="team-position">Research Assistant</p>
-    <a href="https://www.linkedin.com/in/qs19981101" class="team-link">
-        🔗 View Profile
-    </a>
-</div>
-            </div>
+        <div class="info-card">
+          <div class="info-icon">🧬</div>
+          <h3 class="info-title">Graph Learning for Brain Health</h3>
+          <p class="info-description">
+            Train GCN/GAT models with early/late/colocalized fusion to detect TBI/PTE-related alterations.
+            Current results show strong temporal/limbic decoupling patterns.
+          </p>
         </div>
-    </section>
 
-    <!-- About Section -->
-    <section class="section" id="about">
-        <div class="container">
-            <h2 class="section-title">About AI Neuroimaging Lab </h2>
-            <p class="section-subtitle">
-                A leading academic lab dedicated to advancing neuroscience through rigorous research in EEG, mental health, and brain imaging
-            </p>
-
-            <div class="hospital-info">
-                <div class="info-card">
-                    <div class="info-icon">🧠</div>
-                    <h3 class="info-title">EEG & Neurophysiology</h3>
-                    <p class="info-description">
-                        By advancing non-invasive brain monitoring using electroencephalography (EEG) and intracranial EEG (iEEG) to better localize epileptic foci and understand neural dynamics.
-                    </p>
-                </div>
-
-                <div class="info-card">
-                    <div class="info-icon">🧩 </div>
-                    <h3 class="info-title">Mental Health & AI</h3>
-                    <p class="info-description">
-                        By leveraging deep learning and large language models, we explore innovative methods for assessing cognitive states and mental health indicators. 
-                    </p>
-                </div>
-
-                <div class="info-card">
-                    <div class="info-icon">🧬</div>
-                    <h3 class="info-title"> Multimodal Brain Imaging</h3>
-                    <p class="info-description">
-                        Combining EEG, MEG, and structural imaging data, we develop multimodal fusion models to map brain source activity with high spatiotemporal accuracy. Our attention-based neural networks extract latent representations from multiple modalities, contributing to next-generation neuroimaging for clinical and research applications.
-                    </p>
-                </div>
-            </div>
+        <div class="info-card">
+          <div class="info-icon">💬</div>
+          <h3 class="info-title">LLMs in Clinical Neuroscience</h3>
+          <p class="info-description">
+            Design semiology-to-lobe benchmarks, evaluate GPT/Claude/Grok/Gemini vs. epileptologists,
+            and fine-tune open-source LLMs with LoRA for structured clinical reasoning.
+          </p>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Publications Section -->
-    <section class="section" id="publications">
-        <div class="container">
-            <h2 class="section-title">Publications & Research</h2>
-            <p class="section-subtitle">
-                Our latest contributions to the field of AI Neuroimaging
-            </p>
+  <!-- Education -->
+  <section class="section section-light" id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
 
-            <div class="publications-grid">
-                <div class="publication-card">
-                    <div class="publication-badge">JMIR'2025</div>
-                  
-                    <h3 class="publication-title">
-                      Clinical Value of ChatGPT for Epilepsy Presurgical Decision-Making:<br>
-                      Systematic Evaluation of Seizure Semiology Interpretation
-                    </h3>
-                  
-                    <p class="publication-authors">
-                      Yaxi Luo, Meng Jiao, Neel Fotedar, Jun-En Ding, Ioannis Karakis, Vikram R Rao, 
-                      Melissa Asmar, Xiaochen Xian, Orwa Aboud, Yuxin Wen, Jack J Lin, 
-                      Fang-Ming Hung, Hai Sun, Felix Rosenow, Feng Liu
-                    </p>
-                  
-                    <p class="publication-description">
-                      This study evaluates the use of ChatGPT for localizing epileptogenic zones (EZs) from seizure semiology. 
-                      ChatGPT outperformed epileptologists in commonly affected brain regions and achieved strong weighted sensitivity, 
-                      supporting its clinical value in epilepsy surgery decision-making.
-                    </p>
-                  
-                    <div class="publication-links">
-                      <a href="https://www.jmir.org/2025/1/e69173/PDF" class="publication-link">📄 Paper</a>
-                      <a href="https://aiepilepsy.stevens.edu/"
-                      class="publication-link">🎥 Demo</a>
-                    </div>
-                  </div>
-                       
+      <div class="exp-list">
 
-                <div class="publication-card">
-                    <div class="publication-badge">NeuroImage'2024</div>
-                    <h3 class="publication-title">
-                        XDL-ESI: Electrophysiological Sources Imaging via Explainable Deep Learning Framework with Validation on Simultaneous EEG and iEEG</h3>
-                    <p class="publication-authors">
-                        Meng Jiao, Xiaochen Xian, Boyu Wang, Yu Zhang, Shihao Yang, Spencer Chen, Hai Sun, Feng Liu
-                    </p>
-                    <p class="publication-description">
-                        This paper proposes XDL-ESI, an interpretable deep learning framework for EEG source imaging. By integrating spatial attention with temporal signal representation and validating against simultaneous iEEG recordings, XDL-ESI achieves state-of-the-art source localization accuracy while offering model explainability. The framework bridges noninvasive and invasive neurophysiological data, aiding precise epileptogenic zone identification.
-                    </p>
-                    <div class="publication-links">
-                        <a href="https://pdf.sciencedirectassets.com/272508/1-s2.0-S1053811924X00130/1-s2.0-S1053811924002994/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEJj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJIMEYCIQD76QVWP2i7Yf8G%2BqgWeBdNYFMhcYf%2BqZmE3nESv64MHgIhAIRG4qAOgZKTo1ThNSdJY6e6rWHrtTYlrfagGDR62SpkKrwFCMH%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQBRoMMDU5MDAzNTQ2ODY1IgzEzcZUQO%2B%2BCTCix44qkAUIkoW4plZ%2BP%2F1IIGc61NVVMF8kYTw9bsIfGIpZB5subai78IGZdhWlkl7hPRAI%2BTRMAV102sFuG%2B6b%2BLU1TL68GvEtSVaygtNjcrjyE1Bf75JL3lDRPDPTRKv9uMMWU8cF0ATmGCJlwBXML5KtQlJN8LOfZgaeeDlglx9jrZMfjmPA0IOVtUQXRjj%2BA8XPJlZIE8Q6nfwJpKUVaqusFLaCDmWlTVohu9U6HGVdmzv17DvW0nFMOKmCdA2iZcrsgqHoWiWdGH%2Br0rj8oy4DiO5AdsM%2BGdRzWypyMUjYKcsDI2SwPYHdaMTTOrLU%2BuwP1lc07ZO3YR3iubrDLKVXeKc0AUiQCxkBbMTBsDwoZWouXGCq1fjUtx8ZQwEclz%2FLHRV7DNjt6bvLgXMq6gRHDRxkcsanlaOgHShGL%2BE2Izk3qJg6Rc9wT7H4btNAG2FUb9kvouWL0%2BaDqwaeaH2ionT8qhzCHbjPjS4PixOdvgBAbzU9AOgvMpJVjM0n2%2BqSFy99egRSHI0vdt7EMqgW%2FD5LnWE7b4NLyX%2F%2FP5HyUkj%2F0lkJUKYBlcCQaPxLJaS7m4mQ%2BLzyH2Fkm%2Be3LQIuHNARxOE3vtqazHNBxSpsCd9zzIgy%2B0uEG4qsBNj%2FMDByj6Em6xplpmA5Ip7sSuGndo8i3ywdDq%2F5oXX2UqAYl%2Bb3cEah6ABu00K1f%2FmCzydnHPZ9B%2BDFUoe2wEgH1JwkK9uwVVHR69ZX1tD5c7%2FXWA762vMOhsHPLC3c6j7TaiRU%2BxUh%2Bf1RwH24srjH4gz2ReilmMbAZiNxa6HfD04aWgzWWY5yGMA6Y53McsPwNMAzTyeNx9YA9abPJtnDTNt9AgfDDdrCa13zRqg2Cph9DTXmZzCT8qjEBjqwAQuE7g8Fe8qoonwr0PIAtC8CSzDowJicNW%2FDx8yDmPnwTmDP%2FLGCfQhNvLBVupFjADXNfNlIsAs59kn7XN%2B%2BtYjxkzW4EZiAyegJRlCL18U3tX1cQsw1EoehF3q7XGJiJSaflBoU6nAloVUKUxnJkPSxuTDlpRyZtHfiVSFg2hCFtXzVS9mMXtIVhcAI4r%2BZBlpLqzveKLSLQoRRJHvyF82lIl9hbQOmHTs7qtfIoKU3&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250730T163600Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYQTJP3T3V%2F20250730%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=99514e71b914fb9c852fd41d9209b582fcfc1d5ec792a934106bdbf8ecfcfb8f&hash=9c040660fbd0d397c92d882e572a4472619c6158259b63af89c35f4bf7176f41&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S1053811924002994&tid=spdf-86f3c445-67fb-45d6-89cf-4b4523739fdc&sid=e65396a169a51346946984b25ba876df5401gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=0f105d59565956570602&rr=967645bebc379cc1&cc=us" class="publication-link">📄 Paper</a>
-                      </div>                      
-                </div>
-
-                <div class="publication-card">
-                    <div class="publication-badge">IEEE JBHI'2024</div>
-                    <h3 class="publication-title">
-                        Multi-Modal Electrophysiological Source Imaging With Attention Neural Networks Based on Deep Fusion of EEG and MEG</h3>
-                      
-                    <p class="publication-authors">
-                        Meng Jiao, Shihao Yang, Xiaochen Xian, Neel Fotedar, Feng Liu
-                    </p>
-                    <p class="publication-description">
-                        This paper presents a novel deep fusion framework that integrates EEG and MEG data for precise brain source localization. 
-                        The proposed attention neural network architecture leverages cross-modal correlations to enhance spatial resolution 
-                        and improve source imaging accuracy. Evaluated on real and simulated data, the model demonstrates robust performance 
-                        and potential for clinical neuroimaging applications.
-                    </p>
-                    <div class="publication-links">
-                        <a href="https://ieeexplore.ieee.org/ielx8/7333/10398877/10587309.pdf?tp=&arnumber=10587309&isnumber=10398877&ref=aHR0cHM6Ly9zY2hvbGFyLmdvb2dsZS5jb20v" class="publication-link">📄 Paper</a>
-                    </div>
-                </div>
+        <!-- NYU -->
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">M.S. Management and Systems (Database Technologies)</div>
+              <div class="exp-org">New York University, New York, NY</div>
             </div>
-        </div>
-    </section>
+            <div class="exp-time">Sept 2023 – May 2025 · GPA 3.88/4.0</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Coursework: Quantitative Model for Decision-Makers (R-studio), Information Technology & Data Analytics (Python: Pandas/NumPy/Matplotlib), Database Technologies for Web Applications (HTML), Data Mining, Financial Modeling, Data Analytics, Machine Learning in Financial, Database Design (SQL and perform stock analysis), Information Security Management, Strategic Management of Technological Innovation, etc.</li>
+          </ul>
 
-    <!-- Footer -->
-    <footer class="footer" id="contact">
-        <div class="container">
-            <div class="footer-content">
-                <h3 style="margin-bottom: 1rem; font-size: 1.5rem;">Get in Touch</h3>
-                <p>
-                    Interested in collaborating or learning more about our research?<br>
-                    We welcome partnerships with academic institutions, industry partners, and fellow researchers.
-                </p>
-                <p style="margin-top: 1.5rem;">
-                    <strong>AI Neuroimaging Research Team</strong><br>
-                    📧 <a href="fliu22@stevens.edu" class="footer-link">fliu22@stevens.edu</a><br>
-                    🏥 <a href="https://www.stevens.edu/profile/fliu22" class="footer-link">www.stevens.edu</a><br>
-                    📍 New Jersey, US state
-                </p>
-                <p
-                    style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.1); opacity: 0.6;">
-                    © AI Neuroimaging Research Team. All rights reserved.
-                </p>
+          <div class="edu-extras">
+            <a class="edu-extra-card" href="static/docs/NYU_transcript.pdf" target="_blank">
+              <span class="edu-extra-icon">📄</span><span>Transcript</span>
+            </a>
+            <a class="edu-extra-card" href="static/docs/NYU_graduation.pdf" target="_blank">
+              <span class="edu-extra-icon">🎓</span><span>Graduation Photo</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Korea University -->
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">B.B.A. in Financial Engineering</div>
+              <div class="exp-org">Korea University, Seoul, South Korea</div>
             </div>
+            <div class="exp-time">Sept 2017 – Aug 2021</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Coursework: Mathematics, Statistics, Applied Time Series Analysis, Regression Analysis, Business Analysis (Python), Finance, Investment, Accounting, Marketing Research, Strategy Market Analysis, Consumer Behavior (SPSS), Micro/Macroeconomics, etc.</li>
+          </ul>
+
+          <div class="edu-extras">
+            <a class="edu-extra-card" href="static/docs/KU_graduation.pdf" target="_blank">
+              <span class="edu-extra-icon">🎓</span><span>Graduation Photo</span>
+            </a>
+          </div>
         </div>
-    </footer>
 
-    <script>
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
+      </div>
+    </div>
+  </section>
 
-        // Add animation on scroll
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
+  <!-- Experience -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
 
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, observerOptions);
+      <!-- Research Experience -->
+      <h3 style="font-size:1.6rem; font-weight:700; margin: 1rem 0;">Research Experience</h3>
+      <div class="exp-list">
 
-        // Observe all cards for animation
-        document.querySelectorAll('.info-card, .team-member, .publication-card').forEach(el => {
-            el.style.opacity = '0';
-            el.style.transform = 'translateY(20px)';
-            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-            observer.observe(el);
-        });
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Research Assistant</div>
+              <div class="exp-org">Brain Imaging & Graph Learning Lab (BAGL-Lab), Stevens Institute of Technology</div>
+            </div>
+            <div class="exp-time">Feb 2025 – Present · Hoboken, NJ</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Built multimodal brain networks by coupling fMRI with DWI/DTI (FSL, MRtrix, SPM, MATLAB, Python, Linux).</li>
+            <li>Observed structure–function decoupling in temporal/limbic systems; trained GCN/GAT classifiers with multimodal fusion (HC vs. TBI ≈ 70%, 3-class up to 57%).</li>
+            <li>Designed semiology→lobe/region benchmark (89-case + 800-case expansion) and evaluated LLMs vs. epileptologists using RSens/WSens/F1 and McNemar tests.</li>
+            <li>Fine-tuned Llama-3.x with LoRA on clinical corpora; improved schema extraction and Q&A consistency.</li>
+            <li>Prototyped automated neuroimaging + LLM reporting pipeline (Nipype + structured report generation).</li>
+          </ul>
+        </div>
 
-        // Navigation background on scroll
-        window.addEventListener('scroll', () => {
-            const navbar = document.querySelector('.navbar');
-            if (window.scrollY > 100) {
-                navbar.style.background = 'rgba(255, 255, 255, 0.98)';
-            } else {
-                navbar.style.background = 'rgba(255, 255, 255, 0.95)';
-            }
-        });
-    </script>
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Postdoctoral Data Analyst – Climate Change AI Project</div>
+              <div class="exp-org">Cornell Tech</div>
+            </div>
+            <div class="exp-time">Jan 2025 – May 2025 · New York, NY</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Conducted data cleaning, preprocessing, and modeling on climate and ESG datasets to support research at the intersection of ML and climate policy.</li>
+            <li>Translated complex raw data into visual reports and policy-relevant narratives for faculty and external partners.</li>
+            <li>Supported project planning and stakeholder communication to keep deliverables aligned with research and funding objectives.</li>
+          </ul>
+          <a class="edu-extra-card" href="static/docs/Volunteer agreement_QI SHENG_Climate Change AI (CCAI).pdf" target="_blank">
+            <span class="edu-extra-icon">📘</span><span>Certification</span>
+          </a>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">AI Developer & Analyst – Media Integrity Project</div>
+              <div class="exp-org">United Nations International Computing Centre (UNICC)</div>
+            </div>
+            <div class="exp-time">Jan 2025 – May 2025 · New York, NY</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Designed and implemented an AI-driven multilingual media analysis platform to detect misinformation and harmful narratives across six UN languages.</li>
+            <li>Built and optimized ML pipelines for text, audio, and video datasets (>150,000 labeled items), ensuring high-accuracy classification.</li>
+            <li>Developed synthetic datasets and benchmarking frameworks to test robustness against bias, sarcasm, and multimodal contexts.</li>
+            <li>Collaborated with UN agencies to translate technical findings into policy insights, producing training materials and reports for ethical AI adoption.</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Work Experience -->
+      <h3 style="font-size:1.6rem; font-weight:700; margin: 2.5rem 0 1rem;">Work Experience</h3>
+      <div class="exp-list">
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Student Assistant – Research Finance Support</div>
+              <div class="exp-org">New York University</div>
+            </div>
+            <div class="exp-time">Jun 2024 – May 2025 · New York, NY</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Developed financial data dashboards in Power BI/Tableau to monitor budgets and reports, improving decision efficiency.</li>
+            <li>Optimized invoicing and reimbursement workflows, enhancing QC and accuracy by reducing system bugs.</li>
+            <li>Coordinated cross-department communication and produced daily/weekly/annual financial reports.</li>
+            <li>Maintained enterprise systems (UDW+, SMART, ServiceLink) for timely and accurate data updates.</li>
+          </ul>
+          <a class="edu-extra-card" href="static/docs/Qi Sheng nyu job.pdf" target="_blank">
+            <span class="edu-extra-icon">📘</span><span>Certification</span>
+          </a>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Database Intern – Business Data & Strategy</div>
+              <div class="exp-org">Crossingz</div>
+            </div>
+            <div class="exp-time">May 2024 – Aug 2024 · New York, NY</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Performed customer/operations analytics to support content optimization and market decisions.</li>
+            <li>Built Python + SQL monitoring programs for daily real-time updates across App/Web.</li>
+            <li>Scaled LinkedIn from 0 to 1,000+ followers and increased website traffic by ~30% via SEO and structured data strategies.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Project Manager Intern</div>
+              <div class="exp-org">1Token</div>
+            </div>
+            <div class="exp-time">Jan 2024 – Apr 2024 · New York, NY</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Monitored blockchain trading data to identify irregular patterns and resolve customer issues.</li>
+            <li>Developed SQL analyses for OKX API outage diagnostics, pinpointing failure accounts and improving client trust.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Researcher – Structured Finance</div>
+              <div class="exp-org">Orient Minerva Asset Management</div>
+            </div>
+            <div class="exp-time">Jun 2023 – Aug 2023 · Beijing, China</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Researched consumer-finance ABS/RMBS products and delivered weekly performance reviews.</li>
+            <li>Identified market opportunities contributing to a ~20% revenue increase.</li>
+            <li>Supported securitization projects with analytical insights for client-facing reports.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Data Cloud Intelligence Intern</div>
+              <div class="exp-org">Dark Horse Technology Group</div>
+            </div>
+            <div class="exp-time">Apr 2023 – Jul 2023 · Beijing, China</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Researched Web3/AIGC market opportunities and produced trend analyses for business innovation.</li>
+            <li>Organized innovation conferences and stakeholder review meetings.</li>
+            <li>Designed data visualizations and strategy reports for executive decisions.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Financial Analyst – Textile, Apparel & Education Group</div>
+              <div class="exp-org">Huaxi Securities</div>
+            </div>
+            <div class="exp-time">Feb 2023 – Apr 2023 · Beijing, China</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Conducted sector strategy analysis (SWOT/PEST/Porter’s Five Forces).</li>
+            <li>Built valuation models and forecasts, generating investment recommendations adopted by senior analysts.</li>
+            <li>Monitored macro/policy risks and provided concise updates supporting investment decisions.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Data Analyst – Management Consulting</div>
+              <div class="exp-org">PwC Consulting</div>
+            </div>
+            <div class="exp-time">Dec 2022 – Jan 2023 · Shanghai, China</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Collected and analyzed telecom, energy, and FMCG data using Python, SQL, and Tableau.</li>
+            <li>Delivered executive-ready visual insights for client strategy workshops.</li>
+            <li>Evaluated UX for financial automation platforms and proposed enhancements to improve adoption.</li>
+          </ul>
+          <a class="edu-extra-card" href="static/docs/Zeng-Letter.pdf" target="_blank">
+            <span class="edu-extra-icon">📘</span><span>Reference letter</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section section-light" id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">Selected training and applied AI/data engineering projects.</p>
+
+      <div class="exp-list">
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">AI & Data Engineering Program (LaiOffer)</div>
+              <div class="exp-org">17-week intensive training · 2025</div>
+            </div>
+            <div class="exp-time">Completed in 2025</div>
+          </div>
+
+          <ul class="exp-bullets">
+            <li>Completed a 17-week AI & Data Engineering program covering machine learning, deep learning, statistical modeling, logistic regression, decision trees, XGBoost, Spark big-data analytics, recommender systems, time-series forecasting, and NLP.</li>
+            <li>Gained hands-on experience across the full pipeline: data cleaning, feature engineering, model training, evaluation, and A/B testing using Python, SQL, and Tableau.</li>
+            <li>Worked on real-world enterprise cases including bank customer churn prediction, financial fraud detection, and text topic modeling, strengthening practical modeling and business-problem solving skills.</li>
+          </ul>
+
+          <div class="edu-extras cert-row">
+            <a class="edu-extra-card" href="static/docs/AI in data engineering.png" target="_blank">
+              <span class="edu-extra-icon">🏅</span><span>Certificate (EN)</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Awards -->
+  <section class="section" id="awards">
+    <div class="container">
+      <h2 class="section-title">Awards & Scholarships</h2>
+
+      <div class="exp-list">
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Grand Prize – Crossingz AI Hackathon</div>
+              <div class="exp-org">Apr 2024</div>
+            </div>
+            <div class="exp-time">New York, NY</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Developed an AI-powered social travel app integrating personalized local recommendations and backpacker matchmaking.</li>
+            <li>Owned itinerary auto-generation (Python + LLM API), attraction/restaurant retrieval & re-ranking (vector search + rule features), and safe matching based on preference vectors and constraints.</li>
+            <li>Built a demo-ready MVP within 6 hours (GitHub runnable + Figma prototype), winning for innovation, usability, and presentation.</li>
+            <li>Key insight: clearly addressed solo-traveler cold-start and choice overload, with a feasible early-growth path via campus/hostel communities.</li>
+          </ul>
+          <div class="edu-extras cert-row">
+            <a class="edu-extra-card" href="static/docs/Crossingz_Qi Sheng.jpg" target="_blank">
+              <span class="edu-extra-icon">🏅</span><span>Certificate</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Excellent Award – Unilever Dove Innovation Challenge</div>
+              <div class="exp-org">SPS Leadership Lab: Real Careers Life Design Challenge</div>
+            </div>
+            <div class="exp-time">Apr 2024 · New York, NY</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Applied design thinking (empathize–define–ideate–prototype–test) to propose a 2026 Dove Hair co-innovation strategy.</li>
+            <li>Mapped the consumer journey for women aged 18–35 and identified key retail pain points, recommending differentiated co-marketing and product pathways.</li>
+            <li>Delivered visual prototypes and risk/compliance mitigations; awarded “Excellent Award.”</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Program-level Professional Development Scholarship</div>
+              <div class="exp-org">NYU SPS</div>
+            </div>
+            <div class="exp-time">Apr 2025</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Awarded for outstanding academic performance, leadership, and industry practice; supports extended training in brand innovation, data analytics, and career development.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section class="section section-light" id="publications">
+    <div class="container">
+      <h2 class="section-title">Publications & In-Submission Work</h2>
+      <p class="section-subtitle">My first-author and core-contributor papers.</p>
+
+      <div class="publications-grid">
+
+        <div class="publication-card">
+          <div class="publication-badge">In Submission · NEDSI 2026</div>
+          <h3 class="publication-title">Multilingual and Multimodal AI for Media Integrity: Real-Time Detection of Harmful Narratives Across Languages and Formats</h3>
+          <p class="publication-authors">Qi (Judy) Sheng — First Author / System Builder</p>
+          <p class="publication-description">
+            End-to-end multimodal pipeline (NLP + ASR + CV) and real-time web platform.
+            Whisper transcription, GPT-4o toxicity analysis, MediaPipe/OpenCV gesture cues; >95% accuracy across six languages.
+          </p>
+          <div class="publication-links">
+            <a href="https://github.com/FlashCarrot/VeriMedia.git" class="publication-link">💻 Code</a>
+          </div>
+        </div>
+
+        <div class="publication-card">
+          <div class="publication-badge">In Submission · Nov 2025</div>
+          <h3 class="publication-title">Inferring Epileptogenic Zone from Epilepsy Semiology: An Updated Evaluation of Large Language Models</h3>
+          <p class="publication-authors">Qi (Judy) Sheng — First Author</p>
+          <p class="publication-description">
+            Built an 800+ case semiology→lobe dataset; designed evaluation protocols and compared GPT-4o/Gemini/Grok to epileptologists using RSens/WSens/F1 and significance tests.
+          </p>
+        </div>
+
+        <div class="publication-card">
+          <div class="publication-badge">In Submission · IEEE Journal</div>
+          <h3 class="publication-title">Learning Structural-Functional Brain Network Alterations for Traumatic Brain Injury and Post-Traumatic Epilepsy Prediction</h3>
+          <p class="publication-authors">Qi (Judy) Sheng — Lead on preprocessing & GNN modeling</p>
+          <p class="publication-description">
+            Structural–functional coupling analysis and multimodal GCN/GAT classifiers; strongest alterations in temporal/limbic networks.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lab Work -->
+  <section class="section" id="labwork">
+    <div class="container">
+      <h2 class="section-title">Lab Work & Publications</h2>
+      <p class="section-subtitle">
+        Work conducted as part of BAGL-Lab. Lab homepage:
+        <a href="https://ding1119.github.io/fengliulab-ai-main/" target="_blank">BAGL-Lab Website</a>
+      </p>
+
+      <div class="publications-grid">
+        <div class="publication-card">
+          <div class="publication-badge">JMIR 2025 · BAGL-Lab</div>
+          <h3 class="publication-title">
+            Clinical Value of ChatGPT for Epilepsy Presurgical Decision-Making: Systematic Evaluation of Seizure Semiology Interpretation
+          </h3>
+          <p class="publication-authors">Luo et al., with BAGL-Lab collaborators</p>
+          <p class="publication-description">
+            Lab study evaluating ChatGPT for epileptogenic-zone localization from semiology and benchmarking against epileptologists.
+          </p>
+          <div class="publication-links">
+            <a href="https://www.jmir.org/2025/1/e69173/PDF" class="publication-link">📄 Paper</a>
+            <a href="https://aiepilepsy.stevens.edu/" class="publication-link">🎥 Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section-light" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">Tools and methods I use in AI, neuroimaging, and data analytics.</p>
+
+      <!-- GRE / TOEFL links -->
+      <div class="skills-extras">
+        <a class="edu-extra-card" href="static/docs/gre text score.pdf" target="_blank">
+          <span class="edu-extra-icon">📘</span><span>GRE Score Report</span>
+        </a>
+        <a class="edu-extra-card" href="static/docs/toefl.pdf" target="_blank">
+          <span class="edu-extra-icon">📗</span><span>TOEFL Score Report</span>
+        </a>
+      </div>
+
+      <div class="hospital-info">
+        <div class="info-card">
+          <div class="info-icon">💻</div>
+          <h3 class="info-title">Programming & Data</h3>
+          <p class="info-description">
+            Python (NumPy/Pandas/PyTorch), R, MATLAB, SQL, Bash, Spark, SPSS/SAS, C++ basics.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">🧪</div>
+          <h3 class="info-title">Neuroimaging</h3>
+          <p class="info-description">
+            FSL (topup/eddy, dtifit, FEAT), MRtrix, SPM, Nipype, atlas parcellation, HPC/Linux workflows.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">🤖</div>
+          <h3 class="info-title">ML / LLM</h3>
+          <p class="info-description">
+            GCN/GAT, multimodal fusion, prompt design (ZSP/FSP), LoRA fine-tuning,
+            evaluation metrics (span-F1, calibration), bootstrap significance.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">🛠️</div>
+          <h3 class="info-title">Web / BI</h3>
+          <p class="info-description">
+            Flask/FastAPI, React/Next.js, Tailwind, Power BI, Tableau, PostgreSQL/Oracle, Docker, Git, VS Code.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">☁️</div>
+          <h3 class="info-title">Data Engineering & Cloud</h3>
+          <p class="info-description">
+            ETL pipelines, data validation, workflow automation, BigQuery basics, REST APIs,
+            containerized deployment with Docker, HPC/cluster computing.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">📊</div>
+          <h3 class="info-title">Finance & Analytics</h3>
+          <p class="info-description">
+            Financial modeling, KPI dashboards, A/B testing, causal/diagnostic analysis,
+            structured finance (ABS/RMBS) research and reporting.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">🌍</div>
+          <h3 class="info-title">Languages</h3>
+          <p class="info-description">
+            English (fluent) · Korean (fluent) · Mandarin Chinese (native)
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-content">
+        <h3 style="margin-bottom: 1rem; font-size: 1.5rem;">Get in Touch</h3>
+        <p>
+          Interested in collaborating or learning more about my work?<br>
+          I’m happy to connect with researchers and industry partners.
+        </p>
+
+        <p style="margin-top: 1.5rem;">
+          <strong>Qi (Judy) Sheng</strong><br>
+          📧 <a href="mailto:qs2200@nyu.edu" class="footer-link">qs2200@nyu.edu</a><br>
+          ☎️ <a href="tel:+12012401019" class="footer-link">+1 (201) 240-1019</a><br>
+          🔗 <a href="https://www.linkedin.com/in/qs19981101" class="footer-link">LinkedIn</a><br>
+          📍 New Jersey, USA
+        </p>
+
+        <p style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.1); opacity: 0.7;">
+          © 2025 Qi (Judy) Sheng. 
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    // Scroll animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.info-card, .exp-item, .publication-card').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(el);
+    });
+
+    // Navbar background
+    window.addEventListener('scroll', () => {
+      const navbar = document.querySelector('.navbar');
+      navbar.style.background = window.scrollY > 100
+        ? 'rgba(255, 255, 255, 0.98)'
+        : 'rgba(255, 255, 255, 0.95)';
+    });
+  </script>
 </body>
-
 </html>

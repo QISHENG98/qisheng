@@ -133,5 +133,39 @@ body {
   font-size: smaller;
 }
 
+/* Education extra links (Transcript / Graduation Photo) */
+.edu-extras {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.edu-extra-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+}
+
+.edu-extra-card:hover {
+  background: var(--primary-color);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(74,144,226,0.25);
+}
+
+.edu-extra-icon {
+  font-size: 1.2rem;
+}
+
 
 
